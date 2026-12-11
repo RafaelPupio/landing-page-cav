@@ -38,7 +38,7 @@ Dois endurecimentos aplicados nessa passada, ambos preventivos:
 Conectar o carrossel ao Instagram profissional `@comunidadearvoredavida`. Rafael confirmou
 acesso e Painel profissional; ainda não tem aplicativo Meta. Código preparado com feed
 somente leitura, carrossel de até 12 posts, cache Redis de 30 minutos e renovação diária
-agendada (renova token semanalmente após elegibilidade). **Ainda não conectado nem publicado.**
+agendada (renova token semanalmente após elegibilidade). **Ainda não conectado nem publicado.** PR draft [#14](https://github.com/RafaelPupio/landing-page-cav/pull/14), implementação `1c557b8`.
 
 Pendências: criar app Meta/Instagram Login, autorizar conta com `instagram_business_basic`,
 configurar Redis REST privado e variáveis somente em produção, validar publicações reais e
