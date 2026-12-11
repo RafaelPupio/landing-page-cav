@@ -35,7 +35,7 @@ function politicaDeSeguranca(): string {
     "default-src 'self'",
     `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ""}`,
     "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: blob:",
+    "img-src 'self' data: blob: https://*.cdninstagram.com https://*.fbcdn.net https://cdninstagram.com https://fbcdn.net",
     "font-src 'self'",
     // O logo animado (public/logo-animado.mp4) é servido pelo próprio site.
     "media-src 'self'",

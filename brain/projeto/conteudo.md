@@ -77,3 +77,11 @@ Dois caminhos, e a imagem tem prioridade sobre o Canva incorporado quando os doi
 O motivo é concreto: o schema.org não sabe dizer "todo primeiro domingo do mês". Declarar a Santa Ceia como `openingHoursSpecification` diria ao Google que a igreja abre às 8h **todo** domingo — falso em três semanas de cada quatro, e invisível para quem só olha a página. O culto mensal aparece normalmente no cartão de visita; só não vira dado estruturado.
 
 Travado por `tests/seo/jsonld.test.tsx`, que verifica tanto um caso construído quanto o conteúdo real.
+
+## Instagram — integração preparada em 2026-12-11
+
+Rótulos em `site.instagram`; publicações vêm da Meta, não de edição manual do JSON.
+Até 12 posts após Mensagens, foto/capa de Reel e link original, sem autoplay. Cache privado
+atualizado sob demanda a cada 30min. Sem conexão ou após falha prolongada, permanece o link
+para o perfil. Rafael confirmou conta profissional, mas ainda precisa criar app e autorizar.
+Guia de configuração e reconexão: `docs/integracoes/instagram.md`. Home continua estática.
