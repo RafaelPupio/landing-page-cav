@@ -1,8 +1,8 @@
-# Status — atualizado 2026-09-03
+# Status — atualizado 2026-12-11
 
 ## Onde estamos
 
-**Fase: implementação concluída e integrada na `main`.** As 14 tasks do plano foram executadas, cada uma com revisão independente, mais uma revisão final de todo o branch. PR #1 mergeado em 2026-08-09.
+**Fase: site publicado; integração Instagram em preparação na branch `codex/instagram-meta`.** As 14 tasks do plano foram executadas, cada uma com revisão independente, mais uma revisão final de todo o branch. PR #1 mergeado em 2026-08-09.
 
 - [x] Brainstorming, design e escolha de layout (direção D — Capítulos)
 - [x] Spec com o conteúdo integral do folder no apêndice
@@ -19,7 +19,7 @@
 - [x] Botão do Spotify em Mensagens, rodapé e `sameAs` (PR #10, mergeado 2026-09-02)
 - [ ] Atalhos do topo em duas faixas, redes com cor de plataforma — **PR #11 aberto, aguardando o Rafael**
 
-Suíte: **159 testes**, 19 arquivos. `npm run build` e `npm run lint` limpos.
+Suíte verificada nesta branch: **178 testes**, 23 arquivos. `npm run build` e `npm run lint` limpos.
 
 ## Segurança
 
@@ -35,7 +35,16 @@ Dois endurecimentos aplicados nessa passada, ambos preventivos:
 
 ## Próximo passo
 
-O trabalho de código acabou. O que falta é do Rafael e da igreja — ver a tabela abaixo. A ordem de maior retorno: **Perfil da Empresa no Google** (pesa mais que o site para busca local), depois domínio + Vercel, depois fotos e logo.
+Conectar o carrossel ao Instagram profissional `@comunidadearvoredavida`. Rafael confirmou
+acesso e Painel profissional; ainda não tem aplicativo Meta. Código preparado com feed
+somente leitura, carrossel de até 12 posts, cache Redis de 30 minutos e renovação diária
+agendada (renova token semanalmente após elegibilidade). **Ainda não conectado nem publicado.** PR draft [#14](https://github.com/RafaelPupio/landing-page-cav/pull/14), implementação `1c557b8`.
+
+Pendências: criar app Meta/Instagram Login, autorizar conta com `instagram_business_basic`,
+configurar Redis REST privado e variáveis somente em produção, validar publicações reais e
+renovação. Guia: `docs/integracoes/instagram.md`. Não há variáveis no projeto Vercel conforme
+consulta de 2026-12-11. Testes simulados, build e lint passaram; navegador local em 390px
+confirmou rolagem, fallback e rotas de edição 404. A home continua estática.
 
 ## Bloqueios reais
 

@@ -9,6 +9,7 @@ import Cuidado from '@/components/sections/Cuidado'
 import Lideranca from '@/components/sections/Lideranca'
 import Credo from '@/components/sections/Credo'
 import Mensagens from '@/components/sections/Mensagens'
+import Instagram from '@/components/sections/Instagram'
 import Agenda from '@/components/sections/Agenda'
 import Generosidade from '@/components/sections/Generosidade'
 import PrimeiraVez from '@/components/sections/PrimeiraVez'
@@ -35,6 +36,7 @@ export default function Pagina() {
           <Historia historia={site.historia} />
           <Proposito proposito={site.proposito} />
           <Mensagens mensagens={site.mensagens} />
+          <Instagram conteudo={site.instagram} perfil={site.redes.instagram} />
           <Agenda agenda={site.agenda} />
           <Cuidado cuidado={site.cuidado} />
           <Lideranca lideranca={site.lideranca} />

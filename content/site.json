@@ -395,5 +395,14 @@
   },
   "rodape": {
     "texto": ""
+  },
+  "instagram": {
+    "rotulo": "Comunidade em movimento",
+    "titulo": "Últimas publicações",
+    "perfilTexto": "Ver no Instagram",
+    "anteriorTexto": "Publicações anteriores",
+    "proximoTexto": "Próximas publicações",
+    "publicacaoTexto": "Ver publicação no Instagram",
+    "galeriaTexto": "Publicações recentes da comunidade"
   }
 }

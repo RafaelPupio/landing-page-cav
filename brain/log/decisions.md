@@ -73,3 +73,7 @@ next to this file. Open the quarter you need, never the whole history.
 - `2026-09-02` Atalhos do topo em duas faixas, redes com cor de plataforma
 - `2026-09-03` Ícone do Spotify: traçado oficial, e o ajuste ótico que ele exigiu
 - `2026-09-03` Rótulos dos botões de Mensagens, e a contradição que eles criaram
+
+## 2026-Q4 — `decisions/2026-Q4.md`
+
+- `2026-12-11` Instagram direto via Meta escolhido por Rafael; carrossel e cache/renovação preparados, ativação pendente.

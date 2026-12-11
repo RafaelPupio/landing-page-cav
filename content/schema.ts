@@ -264,6 +264,11 @@ export const siteSchema = z.object({
     ctaTelefoneTexto: z.string().min(1),
     mapaTitulo: z.string().min(1),
   }),
+  instagram: z.object({
+    rotulo: z.string().min(1), titulo: z.string().min(1), perfilTexto: z.string().min(1),
+    anteriorTexto: z.string().min(1), proximoTexto: z.string().min(1),
+    publicacaoTexto: z.string().min(1), galeriaTexto: z.string().min(1),
+  }),
   rodape: z.object({ texto: z.string() }),
 })
 
